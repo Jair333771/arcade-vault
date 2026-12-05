@@ -34,3 +34,6 @@ The current `app/` still holds the stock Create Next App template (English text,
 
 - `AGENTS.md` (imported above) warns that this Next.js version has breaking changes. Read the matching guide in `node_modules/next/dist/docs/` before writing Next.js code.
 - `README.md` has uncommitted edits (Spanish project description, "Spec Driven Design" section pointing to `/spec` and `/spec-impl`). Those folders do not exist in the repo yet.
+
+# Skills
+use for each frontend design decision the /frontend-design global skill
